@@ -1,0 +1,22 @@
+{
+  "name": "blackboard-claims",
+  "version": "0.1.0",
+  "description": "Ownership claims for a shared agent blackboard: exclusive field claims, premise checks against the values a claim actually read, and cross field invariants enforced on the merged result instead of on each write in isolation.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["agents", "blackboard", "invariants", "merge", "concurrency", "conflict"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/blackboard-claims.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
